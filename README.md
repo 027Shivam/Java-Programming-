@@ -1,2 +1,13 @@
 # Java-Programming-
-ava-based projects showcasing OOP principles, data structures, algorithms, and backend logic. Includes console apps, file handling, and real-world problem-solving for interviews and portfolio enhancement
+Basic Programs
+Math Programs, Bit Manipulation
+Pattern Program
+Object Oriented Programming Concepts Examples. (Class and Objects, Inheritence,Polymorphism, Abstraction, Encapsulation)
+Interface Examples
+Design Patterns -
+Factory design pattern
+Singleton design pattern
+Observer design pattern
+Decorator design pattern
+String Class
+Lab Work
